@@ -1,1 +1,1 @@
-**For demonstration of features, see [Demonstrations](https://github.com/adiyat-a/atom-vim/wiki/Demonstrations).**
+**For demonstration of features, see [Demonstrations](https://github.com/adiyat-abubakirov/atom-vim/wiki/Demonstrations).**
